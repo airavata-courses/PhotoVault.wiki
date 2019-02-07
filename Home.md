@@ -64,11 +64,11 @@ Make sure you have a python version of 3.6 or higher on your systems.
 * git pull 
 * Import the project into VS code 
 * Create a terminal in VS code  
-* run “npm i"  
-* run “cd client”  
-* run “npm i"  
-* Run cd.. 
-* Run “npm run dev” which will start your front end (localhost:3000) and back end server for Node JS(localhost:5000) 
+  1. run “npm i"  
+  2. run “cd client”  
+  3. run “npm i"  
+  4. Run cd.. 
+  5. Run “npm run dev” which will start your front end (localhost:3000) and back end server for Node JS(localhost:5000) 
 * In the keys.js file (config -> keys.js) replace line 2 with the line sent to you in the email 
  
 ### Java Spring Microservice: 
