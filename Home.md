@@ -1,7 +1,7 @@
 # Welcome to the PhotoVault wiki!
 
 ## **Description:** <br>
-PhotoVault is a website for photo storage. <br>
+PhotoVault is a website for photo storage. PhotoVault allows you to store your pictures on the cloud in an easy and secure way. Sign up, upload, search and download your pictures on the go.<br>
 
 ## Technologies:
 * Frontend - React
@@ -19,21 +19,9 @@ PhotoVault is a website for photo storage. <br>
 * Maven : http://ftp.wayne.edu/apache/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip
 * Pip : https://pip.pypa.io/en/stable/installing/
 
-## Setting up the project:
-MERN Stack Video Tutorial 
-https://drive.google.com/drive/folders/1IhKh7ds419h9y7G0zuKx0fQXXkPw8PA6?usp=sharing 
- 
-Project Wiki 
- 
-PhotoVault: 
-PhotoVault allows you to store your pictures on the cloud in an easy and secure way. 
-Sign up, upload, search and download your pictures on the go. 
-  
-Napkin Diagram 
-Image download failed.
- 
-  
-Architecture Diagram: 
+## Napkin Diagram: 
+
+## Architecture Diagram: 
   
   
   
@@ -60,7 +48,7 @@ Make sure you have a python version of 3.6 or higher on your systems.
 ### Front end ReactJs and Search Microservice(NodeJS)  
 * git clone  https://github.com/airavata-courses/PhotoVault.git 
 * cd PhotoVault 
-* git checkout photoGallery 
+* git checkout GalleryPage 
 * git pull 
 * Import the project into VS code 
 * Create a terminal in VS code  
