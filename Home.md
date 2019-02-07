@@ -19,3 +19,70 @@ PhotoVault is a website for photo storage. <br>
 * Maven : http://ftp.wayne.edu/apache/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip
 * Pip : https://pip.pypa.io/en/stable/installing/
 
+## Setting up the project:
+MERN Stack Video Tutorial 
+https://drive.google.com/drive/folders/1IhKh7ds419h9y7G0zuKx0fQXXkPw8PA6?usp=sharing 
+ 
+Project Wiki 
+ 
+PhotoVault: 
+PhotoVault allows you to store your pictures on the cloud in an easy and secure way. 
+Sign up, upload, search and download your pictures on the go. 
+  
+Napkin Diagram 
+Image download failed.
+ 
+  
+Architecture Diagram: 
+  
+  
+  
+  
+  
+  
+  
+## Setting up the project: 
+The following setup works well for both Mac Windows users 
+### Upload Microservice: Django 
+Make sure you have a python version of 3.6 or higher on your systems.  
+* git clone https://github.com/airavata-courses/PhotoVault.git  
+* cd PhotoVault 
+* git checkout uploadImages 
+* git pull 
+* Follow the following steps for installing Django and running the micro service. 
+  * Assuming you have pip installed already, install django using python –m pip install django 
+  * Check for the version of Django using the command python –m django –version and make sure you have a version above 2.1 or higher so you can run the code properly. 
+  * Install Djongo engine and cloudinary using the command pip install djonjo and pip install cloudinary. 
+  * Open the settings.py file in the django_test_project which is under django_test_project in the PhotoVault folder and add the user, password and mlab credentials for the database from the email at line 113, 114, 115. 
+  * Install cors on your terminal using command pip install django_cors_headers 
+  * From terminal go to PhotoVault folder and then to django_test_project and run the command python manage.py   runserver to run the server. 
+ 
+### Front end ReactJs and Search Microservice(NodeJS)  
+* git clone  https://github.com/airavata-courses/PhotoVault.git 
+* cd PhotoVault 
+* git checkout photoGallery 
+* git pull 
+* Import the project into VS code 
+* Create a terminal in VS code  
+* run “npm i"  
+* run “cd client”  
+* run “npm i"  
+* Run cd.. 
+* Run “npm run dev” which will start your front end (localhost:3000) and back end server for Node JS(localhost:5000) 
+* In the keys.js file (config -> keys.js) replace line 2 with the line sent to you in the email 
+ 
+### Java Spring Microservice: 
+* git clone https://github.com/airavata-courses/PhotoVault.git 
+* cd photoVault 
+* git checkout downloadMicroservice 
+* git pull 
+* Import download media into eclipse 
+* Run the project as a java application 
+* Open application.properties file (src/main/resources) 
+* Change line 4 with the line sent to you on your IU email 
+* Run DownloadMediaApplication.java file (Download media -> src/main/java -> net.codejava.download.media -> DownloadMediaApplication.java) 
+ 
+## Contacts: 
+Uteerna Koul (ukoul@iu.edu) 
+Vrishali Bhor (vbhor@iu.edu) 
+Murtaza Khambaty (mkhambat@iu.edu) 
