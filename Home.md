@@ -1,9 +1,17 @@
-Welcome to the PhotoVault wiki!
+# Welcome to the PhotoVault wiki!
 
-Description: 
+## **Description:** <br>
 PhotoVault is a website for photo storage. <br>
 
-Pre-requisite :
+## Technologies:
+* Frontend - React
+* Microservices:
+* * Python
+* * Java
+* * NodeJS
+* Database - MongoDB
+
+## Pre-requisite:
 
 * Python 3.7 : https://www.python.org/downloads/release/python-370/
 * Java SE JDK 1.8 : https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
