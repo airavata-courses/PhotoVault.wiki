@@ -20,14 +20,9 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
 * Pip : https://pip.pypa.io/en/stable/installing/
 
 ## Napkin Diagram: 
-
+![](https://github.com/airavata-courses/PhotoVault/blob/stagingBranch/Napkin%20Diagram.jpeg)
 ## Architecture Diagram: 
-  
-  
-  
-  
-  
-  
+![](https://github.com/airavata-courses/PhotoVault/blob/stagingBranch/Architecture%20Diagram.jpeg)
   
 ## Setting up the project: 
 The following setup works well for both Mac and Windows users 
