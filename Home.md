@@ -83,6 +83,6 @@ Make sure you have a python version of 3.6 or higher on your systems.
 * Run DownloadMediaApplication.java file (Download media -> src/main/java -> net.codejava.download.media -> DownloadMediaApplication.java) 
  
 ## Contacts: 
-Uteerna Koul (ukoul@iu.edu) 
-Vrishali Bhor (vbhor@iu.edu) 
+Uteerna Koul (ukoul@iu.edu) <br>
+Vrishali Bhor (vbhor@iu.edu) <br>
 Murtaza Khambaty (mkhambat@iu.edu) 
