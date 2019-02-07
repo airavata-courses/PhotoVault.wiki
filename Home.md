@@ -6,9 +6,9 @@ PhotoVault is a website for photo storage. <br>
 ## Technologies:
 * Frontend - React
 * Microservices:
-* * Python
-* * Java
-* * NodeJS
+   * Python
+   * Java
+   * NodeJS
 * Database - MongoDB
 
 ## Pre-requisite:
