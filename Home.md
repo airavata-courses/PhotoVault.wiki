@@ -36,6 +36,11 @@ Make sure you have a python version of 3.6 or higher on your systems.
   * Assuming you have pip installed already, install django using python –m pip install django 
   * Check for the version of Django using the command python –m django –version and make sure you have a version above 2.1 or higher so you can run the code properly. 
   * Install Djongo engine and cloudinary using the command pip install djonjo and pip install cloudinary. 
+  * Also, use the following commands to install the other modules:
+    * pip install pymongo
+    * pip install django-cors-headers
+    * pip install djangorestframework
+    * pip install djangobraces
   * Open the settings.py file in the django_test_project which is under django_test_project in the PhotoVault folder and add the user, password and mlab credentials for the database from the email at line 113, 114, 115. 
   * Install cors on your terminal using command pip install django_cors_headers 
   * From terminal go to PhotoVault folder and then to django_test_project and run the command python manage.py   runserver to run the server. 
