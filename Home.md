@@ -40,7 +40,7 @@ Make sure you have a python version of 3.6 or higher on your systems.
     * pip install pymongo
     * pip install django-cors-headers
     * pip install djangorestframework
-    * pip install djangobraces
+    * pip install django-braces
   * Open the settings.py file in the django_test_project which is under django_test_project in the PhotoVault folder and add the user, password and mlab credentials for the database from the email at line 113, 114, 115. 
   * Install cors on your terminal using command pip install django_cors_headers 
   * From terminal go to PhotoVault folder and then to django_test_project and run the command python manage.py   runserver to run the server. 
