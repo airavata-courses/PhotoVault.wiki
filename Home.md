@@ -62,13 +62,12 @@ Make sure you have a python version of 3.6 or higher on your systems.
 ### Java Spring Microservice: 
 * git clone https://github.com/airavata-courses/PhotoVault.git 
 * cd photoVault 
-* git checkout downloadMicroservice 
-* git pull 
-* Import download media into eclipse 
-* Run the project as a java application 
+* git checkout exploreMicroservice 
+* git pull
+* Import exploreImages directory into eclipse 
 * Open application.properties file (src/main/resources) 
 * Change line 4 with the line sent to you on your IU email 
-* Run DownloadMediaApplication.java file (Download media -> src/main/java -> net.codejava.download.media -> DownloadMediaApplication.java) 
+* Run ExploreImagesApplication.java file (Download media -> src/main/java -> net.codejava.exploreImages -> ExploreImagesApplication.java) 
  
 ## Contacts: 
 Uteerna Koul (ukoul@iu.edu) <br>
