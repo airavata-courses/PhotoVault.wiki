@@ -22,7 +22,7 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
 ## Napkin Diagram: 
 ![](https://github.com/airavata-courses/PhotoVault/blob/release-1.0.1/NapkinDiagram2.jpg)
 ## Architecture Diagram: 
-![](https://github.com/airavata-courses/PhotoVault/blob/stagingBranch/Architecture%20Diagram.jpeg)
+![](https://github.com/airavata-courses/PhotoVault/blob/release-1.0.1/Architecture%20Diagram.jpeg)
   
 ## Setting up the project: 
 The following setup works well for both Mac and Windows users 
