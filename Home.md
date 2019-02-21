@@ -44,7 +44,7 @@ Make sure you have a python version of 3.6 or higher on your systems
 * From terminal go to PhotoVault -> upload-images -> django_test_project 
 * Run the command ```python manage.py runserver``` to run the server 
  
-### Login and Search Microservice(NodeJS)  
+### Login and Search Microservice (NodeJS)  
 * Create folder "LoginSearch" run the following commands
 * ```git clone  https://github.com/airavata-courses/PhotoVault.git```
 * ```cd PhotoVault``` 
