@@ -45,12 +45,12 @@ Make sure you have a python version of 3.6 or higher on your systems
 * Run the command "python manage.py runserver" to run the server 
  
 ### Website (ReactJs)
-## Create folder "Website" run the following commands
-* git clone  https://github.com/airavata-courses/PhotoVault.git 
-* cd PhotoVault 
-* git checkout website
-* npm i
-* npm start
+* Create folder "Website" run the following commands
+* ```git clone  https://github.com/airavata-courses/PhotoVault.git``` 
+* ```cd PhotoVault```
+* ```git checkout website```
+* ```npm i```
+* ```npm start```
  
 ### Login and Search Microservice(NodeJS)  
 ## Create folder "LoginSearch" run the following commands
