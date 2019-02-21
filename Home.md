@@ -26,44 +26,47 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
   
 ## Setting up the project: 
 The following setup works well for both Mac and Windows users 
+
 ### Upload Microservice: Django 
 Make sure you have a python version of 3.6 or higher on your systems  
 * git clone https://github.com/airavata-courses/PhotoVault.git  
 * cd PhotoVault 
 * git checkout uploadImages 
-* git pull 
-* Follow the following steps for installing Django and running the micro service 
-  * Assuming you have pip installed already, install django using python –m pip install django 
-  * Check for the version of Django using the command python –m django –version and make sure you have a version above 2.1 or higher so you can run the code properly. 
-  * Install Djongo engine and cloudinary using the command pip install djonjo and pip install cloudinary 
-  * Also, use the following commands to install the other modules:
-    * pip install pymongo
-    * pip install django-cors-headers
-    * pip install djangorestframework
-    * pip install django-braces
-  * Open the settings.py file in the django_test_project which is under upload-images/django_test_project in the PhotoVault folder and add the user, password and mlab credentials for the database from the email at line 113, 114, 115 
-  * Install cors on your terminal using command pip install django_cors_headers 
-  * From terminal go to PhotoVault folder then upload-images and then to django_test_project and run the command python manage.py   runserver to run the server 
+* Assuming you have pip installed already, run the following commands
+  * python –m pip install django (Make sure you have a version above 2.1 or higher)
+  * pip install djonjo 
+  * pip install cloudinary 
+  * pip install pymongo
+  * pip install django-cors-headers
+  * pip install djangorestframework
+  * pip install django-braces
+* Open the settings.py file in the django_test_project which is under upload-images/django_test_project in the PhotoVault folder and add the user, password and mlab credentials for the database from the email at line 113, 114, 115 
+* From terminal go to PhotoVault -> upload-images -> django_test_project 
+* Run the command "python manage.py runserver" to run the server 
  
-### Front end ReactJs and Search Microservice(NodeJS)  
+### Website (ReactJs)
+# Create folder "Website" run the following commands
 * git clone  https://github.com/airavata-courses/PhotoVault.git 
 * cd PhotoVault 
-* git checkout GalleryPage 
-* git pull 
-* Import the project into VS code 
-* Create a terminal in VS code  
-  * run “npm i"  
-  * run “cd client”  
-  * run “npm i"  
-  * Run cd.. 
-  * Run “npm run dev” which will start your front end (localhost:3000) and back end server for Node JS(localhost:5000) 
-* In the keys.js file (config -> keys.js) replace line 2 with the line sent to you in the email 
+* git checkout website
+* npm i
+* npm start
  
-### Java Spring Microservice: 
+### Login and Search Microservice(NodeJS)  
+# Create folder "LoginSearch" run the following commands
+* git clone  https://github.com/airavata-courses/PhotoVault.git 
+* cd PhotoVault 
+* git checkout loginSearch
+# In the keys.js file (config -> keys.js) replace line 2 with the line sent to you in the email
+# Run the following commands
+* npm i
+* npm start
+
+### Explore Microservice (Java): 
+# Create folder "Explore" run the following commands
 * git clone https://github.com/airavata-courses/PhotoVault.git 
-* cd photoVault 
+* cd PhotoVault 
 * git checkout exploreMicroservice 
-* git pull
 * Import exploreImages directory into eclipse 
 * Open application.properties file (src/main/resources) 
 * Change line 4 with the line sent to you on your IU email 
