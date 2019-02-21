@@ -44,14 +44,6 @@ Make sure you have a python version of 3.6 or higher on your systems
 * From terminal go to PhotoVault -> upload-images -> django_test_project 
 * Run the command ```python manage.py runserver``` to run the server 
  
-### Website (ReactJs)
-* Create folder "Website" run the following commands
-* ```git clone  https://github.com/airavata-courses/PhotoVault.git``` 
-* ```cd PhotoVault```
-* ```git checkout website```
-* ```npm i```
-* ```npm start```
- 
 ### Login and Search Microservice(NodeJS)  
 * Create folder "LoginSearch" run the following commands
 * ```git clone  https://github.com/airavata-courses/PhotoVault.git```
@@ -71,6 +63,14 @@ Make sure you have a python version of 3.6 or higher on your systems
 * Open application.properties file (src/main/resources) 
 * Change line 4 with the line sent to you on your IU email 
 * Run ExploreImagesApplication.java file (Download media -> src/main/java -> net.codejava.exploreImages -> ExploreImagesApplication.java) 
+
+### Website (ReactJs)
+* Create folder "Website" run the following commands
+* ```git clone  https://github.com/airavata-courses/PhotoVault.git``` 
+* ```cd PhotoVault```
+* ```git checkout website```
+* ```npm i```
+* ```npm start```
  
 ## Contacts: 
 Uteerna Koul (ukoul@iu.edu) <br>
