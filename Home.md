@@ -34,7 +34,7 @@ Make sure you have a python version of 3.6 or higher on your systems
 * ```git checkout uploadImages``` 
 * Assuming you have pip installed already, run the following commands
   * ```python –m pip install django``` (Make sure you have a version above 2.1 or higher)
-  * ```pip install djonjo```
+  * ```pip install djongo```
   * ```pip install cloudinary```
   * ```pip install pymongo```
   * ```pip install django-cors-headers```
