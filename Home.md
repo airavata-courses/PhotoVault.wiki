@@ -29,6 +29,7 @@ The following setup works well for both Mac and Windows users
 
 ### Upload Microservice: Django 
 Make sure you have a python version of 3.6 or higher on your systems  
+* Create folder UploadImages and run the following commands
 * ```git clone https://github.com/airavata-courses/PhotoVault.git```
 * ```cd PhotoVault``` 
 * ```git checkout uploadImages``` 
