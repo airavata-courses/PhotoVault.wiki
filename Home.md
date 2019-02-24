@@ -28,6 +28,8 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
 The following setup works well for both Mac and Windows users 
 
 ### Upload Microservice: Django 
+The upload microservice is used to upload the photos to the website and to the save the photo details in the database.
+
 Make sure you have a python version of 3.6 or higher on your systems  
 * Create folder "UploadImages" and run the following commands
 * ```git clone https://github.com/airavata-courses/PhotoVault.git```
