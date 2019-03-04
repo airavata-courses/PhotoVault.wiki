@@ -17,7 +17,7 @@ We created 6 Jetstream instances. One instance is dedicated to run Jenkins serve
 ### Steps to run the project
 * Jenkins Server is running at http://149.165.156.42:8080 (Please mail us for username and password).
 * Add dummy commit to the branches: website, loginSearch, uploadImages, explore (corresponding to each microservice) to run Jenkins 
-* UI can be accessed on http:// 149.165.156.42:3000/
+* UI can be accessed on http://149.165.156.42:3000/
 ## Any Challenges faced
 ### Master Worker configuration in Jenkins
 Jenkins Master was unable to authorize with Worker through SSH due to improper permissions in Worker machines. This was resolved by making Master and Worker users as sudoers.
