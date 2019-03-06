@@ -22,4 +22,6 @@ We created 6 Jetstream instances. One instance is dedicated to run Jenkins serve
 * UI can be accessed on http://149.165.156.42:3000/
 ## Any Challenges faced
 ### Master Worker configuration in Jenkins
-Jenkins Master was unable to authorize with Worker through SSH due to improper permissions in Worker machines. This was resolved by making Master and Worker users as sudoers.
+* Jenkins Master was unable to authorize with Worker through SSH due to improper permissions in Worker machines. This was resolved by making Master and Worker users as sudoers.
+### Understanding Consul
+* Understanding what Consul does and how it can be integrated with our website. 
