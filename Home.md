@@ -10,6 +10,9 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
    * Java
    * NodeJS
 * Database - MongoDB
+* CI/CD - Jenkins
+* Load balancing - Consul
+* Cloud storage - Cloudinary
 
 ## Napkin Diagram:
 ![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Napkin%20Diagram.jpg)
