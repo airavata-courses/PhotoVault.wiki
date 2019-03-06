@@ -9,7 +9,7 @@ Consul servers are running on 5 different instances including the instances whic
 
 Consul has been used for Service Discovery, and for KV store for our website. Sensitive information of the website and the database is stored using the KV store.
 
-For more information on Consul please read the documentation at https://www.consul.io/docs/index.html
+For more information on Consul please visit https://www.consul.io/docs/index.html
 
 ## CI/CD using Jenkins
 URL: http://149.165.156.42:8080/
