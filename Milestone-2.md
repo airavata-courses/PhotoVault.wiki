@@ -3,7 +3,9 @@
 * CI/CD using Jenkins
 
 ## Consul
-Consul master is running on 149.165.156.193 (mkhambat-instance2) start the consul server.
+Consul is a service mesh solution providing a full featured control plane with service discovery, configuration, and segmentation functionality. The key features of Consul include Service Discovery, Health Checking, KV Store, Secure Service Communication, and Multi Datacenter. Every node that provides services to Consul runs a Consul agent.The agents talk to one or more Consul servers. The Consul servers are where data is stored and replicated. The servers themselves elect a leader. 
+### Consul usage in PhotoVault
+Consul servers are running on 5 different instances including the instances which have the 3 microservices i.e. Upload, Search and Explore on them, one which has login/register on it and another one server which acts as the Consul Leader(149.165.156.193).
 
 ## CI/CD using Jenkins
 URL: http://149.165.156.42:8080/
