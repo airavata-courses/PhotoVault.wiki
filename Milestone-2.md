@@ -7,6 +7,8 @@ Consul is a service mesh solution providing a full featured control plane with s
 ### Consul usage in PhotoVault
 Consul servers are running on 5 different instances including the instances which have the 3 microservices i.e. Upload, Search and Explore on them, one which has login/register on it and another one server which acts as the Consul Leader(149.165.156.193).
 
+Consul has been used for Service Discovery, and for KV store for our website. Sensitive information of the website and the database is stored using the KV store.
+
 ## CI/CD using Jenkins
 URL: http://149.165.156.42:8080/
 
