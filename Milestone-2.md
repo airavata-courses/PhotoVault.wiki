@@ -5,9 +5,11 @@
 ## Consul
 Consul is a service mesh solution providing a full featured control plane with service discovery, configuration, and segmentation functionality. The key features of Consul include Service Discovery, Health Checking, KV Store, Secure Service Communication, and Multi Datacenter. Every node that provides services to Consul runs a Consul agent.The agents talk to one or more Consul servers. The Consul servers are where data is stored and replicated. The servers themselves elect a leader. 
 ### Consul usage in PhotoVault
-Consul servers are running on 5 different instances including the instances which have the 3 microservices i.e. Upload, Search and Explore on them, one which has login/register on it and another one server which acts as the Consul Leader(149.165.156.193).
-
-Consul has been used for Service Discovery, and for KV store for our website. Sensitive information of the website and the database is stored using the KV store.
+* Consul servers are running on 5 different instances including the instances which have the 3 microservices i.e. Upload, Search and Explore on them, one which has login/register on it and another one server which acts as the Consul Leader(149.165.156.193).
+* We have eliminated the use of hard-coded API calls to the server by using Consul's discovery feature. A Generic API call which looks like this http://149.165.170.233:8000/upload becomes http://uploadService.service.consul:8000/upload. This masks the IP addresses and is helpful when we are making multiple instances of the same service. We do not have to make any changes to the API call every time a new instance is added. Name resolution will be done in all the consul cluster members.
+* All the service registration to consul agents are done automatically by the services (Python, Node JS and Java services) once it starts thus eliminating static configuration files.
+* All the services have health check setup which hits the health API endpoint on the service. And if the health is critical(i.e. service fails to work or crashes), service will be automatically be de-registered by consul thus eliminating failures in the application.
+* Consul's inbuilt KV store is used to load DB configuration in the various services interacting with Database. KV store provides an encrypted Key-Value store and values can be accessed using the consul agent's localhost endpoint. 
 
 For more information on Consul please visit https://www.consul.io/docs/index.html
 
