@@ -15,10 +15,10 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
 * Cloud storage - Cloudinary
 
 ## Napkin Diagram:
-![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Napkin%20Diagram.jpg)
+![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Napkin_Diagram.jpg)
 
 ## Architecture Diagram:
-![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Architecture%20Diagram.jpg)
+![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Architecture_Diagram.jpg)
 
 ## User Stories:
 * Users have to first create an account to log in to the website.
