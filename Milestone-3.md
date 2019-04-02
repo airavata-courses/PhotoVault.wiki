@@ -18,9 +18,6 @@ Kube Monkey is a Kubernetes variant of Chaos Monkey. Kube Monkey randomly termin
 ## Load Balance testing on mocroservices using JMeter
 
 ## Jenkins
-
-We have 5 Jetstream instances. 
-
 ### Jobs and pipelines
 * The job *triggerWebsitePipeline* gets triggered when there is a git push done on the 'docker_website' branch of the repository. Once this job gets completed, it starts the *websitePipeline* which deploys the website.
 * The job *triggerJavaPipeline* gets triggered when there is a git push done on the 'docker_explore' branch of the repository. Once this job gets completed, it starts the *javaPipeline* which deploys the explore microservice.
