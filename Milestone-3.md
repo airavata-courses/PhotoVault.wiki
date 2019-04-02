@@ -6,11 +6,15 @@
 * Continuous integration and continuous deployment using Jenkins
 
 ## Docker
-
+All the microservices were containerized using Docker and stored on DockerHub. These containers had all the configuration and secret files setup to ensure plug and play functionality on the Kubernetes service.
 ## Kubernetes
+### Setup Kubernetes master-slave configuration configuration
+* We created a Kubernetes cluster. The master was set up on an Ubuntu 18.04 Quad flavor instance.
+* We also set up 2 slave Kubernetes machines to run the containers in its pods.
+* Kubernetes master handled the deploying of containers and the replicas on the slave nodes.
 
-## Kube Monkey
-
+### Fault tolerance using Kube Monkey 
+Kube Monkey is a Kubernetes variant of Chaos Monkey. Kube Monkey randomly terminates the pods to see the effect of load balancing of the Kubernetes system. If we see the Kube monkey logs, we notice that it randomly kills different pods in the whitelisted namespaces at a scheduled time or periodically. We can also specify the blacklisted namespaces to make sure that Kube Monkey does not affect them. Kubernetes master then deploys new containers to ensure that the count of replicas is maintained. We can see the pods tables to understand that even before SIGTERM command is executed at the cluster i.e. the pods are killed, the new pod is already building and ready to accept the requests received by the microservice. We can check the creating and terminating of the pods using the command ```watch kubectl get pods```.
 ## JMeter
 
 ## Jenkins
