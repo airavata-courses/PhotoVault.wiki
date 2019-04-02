@@ -5,14 +5,18 @@
 * Capacity and load testing using JMeter 
 * Continuous integration and continuous deployment using Jenkins
 
-## Containerization using Docker
+## Docker
 
-## Container management using Kubernetes
+## Kubernetes
 
-## CI/CD using Jenkins
-URL: http://149.165.156.42:8080/view/PhotoVault/
+## Kube Monkey
 
-We have 5 Jetstream instances. One instance is the Kubernetes master and the UI. 3 instances are running micro-services. All services are deployed automatically on respective VMs(we have implemented Master-Worker configuration for Jenkins).
+## JMeter
+
+## Jenkins
+
+We have 5 Jetstream instances. 
+
 ### Jobs and pipelines
 * The job *triggerWebsitePipeline* gets triggered when there is a git push done on the 'docker_website' branch of the repository. Once this job gets completed, it starts the *websitePipeline* which deploys the website.
 * The job *triggerJavaPipeline* gets triggered when there is a git push done on the 'docker_explore' branch of the repository. Once this job gets completed, it starts the *javaPipeline* which deploys the explore microservice.
