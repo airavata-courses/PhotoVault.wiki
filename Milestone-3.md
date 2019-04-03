@@ -28,3 +28,28 @@ Kube Monkey is a Kubernetes variant of Chaos Monkey. Kube Monkey randomly termin
 * Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (Please mail us for username and password).
 * Add dummy commit to the branches: docker_website, docker_login_search, docker_uploadImages, docker_explore (corresponding to each microservice) to run Jenkins 
 * UI can be accessed on http://149.165.157.198:3000/
+
+## Development branches are as follows:
+* docker-ks8:
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s
+  Description: This branch contains all the YAML files that were used to create the services and deployments of our microservices. This branch also contains the configuration map and deployment files for Kube Monkey.
+
+* docker_website:
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_website
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/websitePipeline/
+  Description: This branch contains the code for the front end of the application. 
+  
+* docker_login_search:
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_login_search
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/nodePipeline/
+  Description: This branch contains the backend code for the login to the website and the code for the search microservice.
+
+* docker_explore: 
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_explore
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/javaPipeline/
+  Description: This branch contains the code for the explore microservice.
+
+* docker_uploadImages:
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/
+  Description: This branch contains the code for the uploading the image microservice.
