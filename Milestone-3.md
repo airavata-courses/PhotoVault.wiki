@@ -92,6 +92,8 @@ We started with testing the load on the UI, then went on to our different micros
 
 The images of the load balance testing using JMeter can be accessed at https://github.com/airavata-courses/PhotoVault/wiki/Milestone-3--JMeter
 
+To improve the throughput we can reduce the number of HTTP requests, cache as much as possible, and load javascript asynchronously.
+
 ## Jenkins
 ### Jobs and pipelines
 * The job *triggerWebsitePipeline* gets triggered when there is a git push done on the 'docker_website' branch of the repository. Once this job gets completed, it starts the *websitePipeline* which deploys the website.
