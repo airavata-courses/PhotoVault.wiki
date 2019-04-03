@@ -35,7 +35,7 @@ While testing please let us know and we will start Kube Monkey.
 ### Steps to run the project
 * Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (Please mail us for username and password).
 * Add dummy commit to the branches: docker_website, docker_login_search, docker_uploadImages, docker_explore (corresponding to each microservice) to run Jenkins 
-* UI can be accessed on http://149.165.157.198:3000/
+* UI can be accessed on http://149.165.157.198:30001/
 
 ## Development branches are as follows:
 ### docker-ks8: 
