@@ -90,7 +90,7 @@ We started with testing the load on the UI, then went on to our different micros
 |      700      | 0.29  | 25.8 |
 |     1000      | 15.7  | 32.3
 
-The images of the load balance testing using JMeter can be accessed at https://github.com/airavata-courses/PhotoVault/wiki/Milestone-3--JMeter
+The images of the load balance testing using JMeter can be accessed at https://github.com/airavata-courses/PhotoVault/wiki/Milestone-3:-JMeter
 
 To improve the throughput, we can reduce the number of HTTP requests, cache as much as possible, and load JavaScript asynchronously.
 
