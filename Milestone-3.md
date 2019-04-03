@@ -152,3 +152,12 @@ To improve our capacity, we increased the number of replicas we had. We started 
   **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages <br>
   **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/ <br>
   **Description:** This branch contains the code for the uploading the image microservice.
+
+## Challenges faced
+**Docker:** All our microservices were in different programming language and hence we had to build and deploy them to a container in different ways.
+
+**Kubernetes:** We faced issues while trying to setup Kubernetes cluster especially when we were trying to create deployments for different services. Our front end was not accessible from the Kubernetes master and we had to start working on it from scratch to get it to work properly.
+
+**Kube Monkey:** Kube monkey does not have enough documentation and hence we faced little difficulty in understanding its working and setting it up with our existing implementations.
+
+**JMeter:** We faced memory issues while executing the test plans with a higher number of requests and we had to update the heap size to make sure that the test plans executed successfully.
