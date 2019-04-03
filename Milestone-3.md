@@ -7,7 +7,11 @@
 
 ## Docker
 All the microservices were containerized using Docker and stored on DockerHub. These containers had all the configuration and secret files setup to ensure plug and play functionality on the Kubernetes service.
+
 ## Kubernetes
+### Kubernetes architecture diagram
+<img src = "https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Kubernetes%20architecture.jpg" width="600" height="800"/>
+
 ### Setup Kubernetes master-slave configuration configuration
 * We created a Kubernetes cluster. The master was set up on an Ubuntu 18.04 Quad flavor instance.
 * We also set up 2 slave Kubernetes machines to run the containers in its pods.
