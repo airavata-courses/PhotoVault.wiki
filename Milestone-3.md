@@ -31,25 +31,25 @@ Kube Monkey is a Kubernetes variant of Chaos Monkey. Kube Monkey randomly termin
 
 ## Development branches are as follows:
 * docker-ks8:
-  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s <br>
   Description: This branch contains all the YAML files that were used to create the services and deployments of our microservices. This branch also contains the configuration map and deployment files for Kube Monkey.
 
 * docker_website:
-  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_website
-  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/websitePipeline/
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_website <br>
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/websitePipeline/ <br>
   Description: This branch contains the code for the front end of the application. 
   
 * docker_login_search:
-  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_login_search
-  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/nodePipeline/
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_login_search <br>
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/nodePipeline/ <br>
   Description: This branch contains the backend code for the login to the website and the code for the search microservice.
 
 * docker_explore: 
-  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_explore
-  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/javaPipeline/
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_explore <br>
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/javaPipeline/ <br>
   Description: This branch contains the code for the explore microservice.
 
 * docker_uploadImages:
-  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages
-  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/
+  Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages <br>
+  Jenkins pipeline: http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/ <br>
   Description: This branch contains the code for the uploading the image microservice.
