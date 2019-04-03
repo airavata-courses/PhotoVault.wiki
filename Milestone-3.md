@@ -92,7 +92,7 @@ We started with testing the load on the UI, then went on to our different micros
 
 The images of the load balance testing using JMeter can be accessed at https://github.com/airavata-courses/PhotoVault/wiki/Milestone-3--JMeter
 
-To improve the throughput we can reduce the number of HTTP requests, cache as much as possible, and load javascript asynchronously.
+To improve the throughput, we can reduce the number of HTTP requests, cache as much as possible, and load javascript asynchronously.
 
 We have observed that, our UI gives a large throughput, however, our other microservices do not. We believe, since all of our microservices interact with a 3rd party Mongodb database (mLab), the throughput is reduced. Making lesser calls to mLab could probably improve the throughput of the microservices.
 
