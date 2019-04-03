@@ -90,6 +90,8 @@ We started with testing the load on the UI, then went on to our different micros
 |      700      | 0.29  | 25.8 |
 |     1000      | 15.7  | 32.3
 
+The images of the load balance testing using JMeter can be accessed at https://github.com/airavata-courses/PhotoVault/wiki/Milestone-3--JMeter
+
 ## Jenkins
 ### Jobs and pipelines
 * The job *triggerWebsitePipeline* gets triggered when there is a git push done on the 'docker_website' branch of the repository. Once this job gets completed, it starts the *websitePipeline* which deploys the website.
@@ -106,22 +108,30 @@ We started with testing the load on the UI, then went on to our different micros
 ### docker-ks8: 
   **__Branch URL:__** https://github.com/airavata-courses/PhotoVault/tree/docker_k8s <br>
   **__Description:__** This branch contains all the YAML files that were used to create the services and deployments of our microservices. This branch also contains the configuration map and deployment files for Kube Monkey.
+
 ****
+
 ### docker_website: 
   **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_website <br>
   **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/websitePipeline/ <br>
-  **Description:** This branch contains the code for the front end of the application. 
+  **Description:** This branch contains the code for the front end of the application.
+
 ****  
+
 ### docker_login_search: 
   **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_login_search <br>
   **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/nodePipeline/ <br>
   **Description:** This branch contains the backend code for the login to the website and the code for the search microservice.
+
 ****
+
 ### docker_explore: 
   **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_explore <br>
   **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/javaPipeline/ <br>
   **Description:** This branch contains the code for the explore microservice.
+
 ****
+
 ### docker_uploadImages: 
   **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages <br>
   **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/ <br>
