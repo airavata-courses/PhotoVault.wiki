@@ -100,11 +100,11 @@ We have observed that, our UI gives a large throughput, however, our other micro
 Our microservices experience significant failure rates only after exceeding the number of requests (capacity) mentioned below:
 
 |   Microservice|  Capacity 	|
-|:--:	|:---:	|:---:	|
-|      UI      | 32000   | 
+|:--:	|:---:	|
+|  UI      | 32000   | 
 |      Search | 18000  | 
 |     Explore | 15000  |
-|     Upload  | 1500
+|     Upload  | 2000
 
 To improve our capacity, we increased the number of replicas we had. We started of with 1 replica, went on to 3 and then 5. As our replicas increased, we observed that our error rate reduced. Increasing the number of replicas from 5 to 8 (or even more) is one possible solution to improving the capacity of our system.
 
