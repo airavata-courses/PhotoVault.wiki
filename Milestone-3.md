@@ -94,6 +94,20 @@ The images of the load balance testing using JMeter can be accessed at https://g
 
 To improve the throughput we can reduce the number of HTTP requests, cache as much as possible, and load javascript asynchronously.
 
+We have observed that, our UI gives a large throughput, however, our other microservices do not. We believe, since all of our microservices interact with a 3rd party Mongodb database (mLab), the throughput is reduced. Making lesser calls to mLab could probably improve the throughput of the microservices.
+
+**Microservice Capacity:**
+Our microservices experience significant failure rates only after exceeding the number of requests (capacity) mentioned below:
+
+|   Microservice|  Capacity 	|
+|:--:	|:---:	|:---:	|
+|      UI      | 32000   | 
+|      Search | 18000  | 
+|     Explore | 15000  |
+|     Upload  | 1500
+
+To improve our capacity, we increased the number of replicas we had. We started of with 1 replica, went on to 3 and then 5. As our replicas increased, we observed that our error rate reduced. Increasing the number of replicas from 5 to 8 (or even more) is one possible solution to improving the capacity of our system.
+
 ## Jenkins
 ### Jobs and pipelines
 * The job *triggerWebsitePipeline* gets triggered when there is a git push done on the 'docker_website' branch of the repository. Once this job gets completed, it starts the *websitePipeline* which deploys the website.
