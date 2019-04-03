@@ -30,26 +30,26 @@ Kube Monkey is a Kubernetes variant of Chaos Monkey. Kube Monkey randomly termin
 * UI can be accessed on http://149.165.157.198:3000/
 
 ## Development branches are as follows:
-* __docker-ks8__: <br>
+### docker-ks8: 
   **__Branch URL:__** https://github.com/airavata-courses/PhotoVault/tree/docker_k8s <br>
   **__Description:__** This branch contains all the YAML files that were used to create the services and deployments of our microservices. This branch also contains the configuration map and deployment files for Kube Monkey.
-
-* __docker_website__: <br>
-  **__Branch URL:__** https://github.com/airavata-courses/PhotoVault/tree/docker_website <br>
-  **__Jenkins pipeline:__** http://149.165.156.42:8080/view/PhotoVault/job/websitePipeline/ <br>
-  **__Description:__** This branch contains the code for the front end of the application. 
-  
-* __docker_login_search__: <br>
-  **__Branch URL:__** https://github.com/airavata-courses/PhotoVault/tree/docker_login_search <br>
-  **__Jenkins pipeline:__** http://149.165.156.42:8080/view/PhotoVault/job/nodePipeline/ <br>
-  **__Description:__** This branch contains the backend code for the login to the website and the code for the search microservice.
-
-* __docker_explore__: <br>
-  **__Branch URL:__** https://github.com/airavata-courses/PhotoVault/tree/docker_explore <br>
-  **__Jenkins pipeline:__** http://149.165.156.42:8080/view/PhotoVault/job/javaPipeline/ <br>
-  **__Description:__** This branch contains the code for the explore microservice.
-
-* __docker_uploadImages__: <br>
-  **__Branch URL:__** https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages <br>
-  **__Jenkins pipeline:__** http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/ <br>
-  **__Description:__** This branch contains the code for the uploading the image microservice.
+****
+### docker_website: 
+  **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_website <br>
+  **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/websitePipeline/ <br>
+  **Description:** This branch contains the code for the front end of the application. 
+****  
+### docker_login_search: 
+  **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_login_search <br>
+  **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/nodePipeline/ <br>
+  **Description:** This branch contains the backend code for the login to the website and the code for the search microservice.
+****
+### docker_explore: 
+  **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_explore <br>
+  **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/javaPipeline/ <br>
+  **Description:** This branch contains the code for the explore microservice.
+****
+### docker_uploadImages: 
+  **Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/docker_uploadImages <br>
+  **Jenkins pipeline:** http://149.165.156.42:8080/view/PhotoVault/job/pythonPipeline/ <br>
+  **Description:** This branch contains the code for the uploading the image microservice.
