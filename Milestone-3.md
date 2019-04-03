@@ -106,7 +106,7 @@ Our microservices experience significant failure rates only after exceeding the 
 |     Explore | 15000  |
 |     Upload  | 2000
 
-To improve our capacity, we increased the number of replicas we had. We started of with 1 replica, went on to 3 and then 5. As our replicas increased, we observed that our error rate reduced. Increasing the number of replicas from 5 to 8 (or even more) is one possible solution to improving the capacity of our system.
+To improve our capacity, we increased the number of replicas we had. We started off with 1 replica, went on to 3 and then 5. As our replicas increased, we observed that our error rate reduced. Increasing the number of replicas from 5 to 8 (or even more) is one possible solution to improving the capacity of our system.
 
 ## Jenkins
 ### Jobs and pipelines
