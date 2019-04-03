@@ -14,7 +14,7 @@ All the microservices were containerized using Docker and stored on DockerHub. T
 
 ### Setup Kubernetes master-slave configuration configuration
 * We created a Kubernetes cluster. The master was set up on an Ubuntu 18.04 Quad flavor instance.
-* We also set up 2 slave Kubernetes machines to run the containers in its pods.
+* We also set up 3 slave Kubernetes machines to run the containers in its pods.
 * Kubernetes master handled the deploying of containers and the replicas on the slave nodes.
 
 ### Fault tolerance using Kube Monkey 
@@ -92,9 +92,9 @@ We started with testing the load on the UI, then went on to our different micros
 
 The images of the load balance testing using JMeter can be accessed at https://github.com/airavata-courses/PhotoVault/wiki/Milestone-3--JMeter
 
-To improve the throughput, we can reduce the number of HTTP requests, cache as much as possible, and load javascript asynchronously.
+To improve the throughput, we can reduce the number of HTTP requests, cache as much as possible, and load JavaScript asynchronously.
 
-We have observed that, our UI gives a large throughput, however, our other microservices do not. We believe, since all of our microservices interact with a 3rd party Mongodb database (mLab), the throughput is reduced. Making lesser calls to mLab could probably improve the throughput of the microservices.
+We have observed that our UI gives a large throughput, however, our other microservices do not. We believe, since all of our microservices interact with a 3rd party MongoDB database (mLab), the throughput is reduced. Making lesser calls to mLab could probably improve the throughput of the microservices.
 
 **Microservice Capacity:**
 Our microservices experience significant failure rates only after exceeding the number of requests (capacity) mentioned below:
