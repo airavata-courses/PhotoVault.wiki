@@ -1,4 +1,4 @@
-# Task Accomplished
+# Tasks Accomplished
 * Containerization using Docker
 * Container management using Kubernetes
 * Testing application's resilience to instance failures using Kube Monkey
@@ -24,6 +24,71 @@ Kube Monkey is a Kubernetes variant of Chaos Monkey. Kube Monkey randomly termin
 While testing please let us know and we will start Kube Monkey.
 
 ## Load Balance testing on microservices using JMeter
+We started with testing the load on the UI, then went on to our different microservices such as Search, Explore and Upload images.
+
+**The throughput/second and error rate for UI for 3 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.0  |    1013.4 |
+|         7000  | 0.0   |    1430.6  |
+|         10000  |  0.0 | 860.8
+
+**The throughput/second and error rate for Search microservice for 3 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.0  |    489.9 |
+|         7000  | 1.91   |    319.4  |
+|         10000  |  5.26 | 891.7
+
+**The throughput/second and error rate for Explore microservice for 3 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.0  |    1134.6 |
+|         7000  | 0.27   |    1435.9  |
+|         10000  |  0.0 | 2093.8
+
+**The throughput/second and error rate for Upload microservice for 3 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         500   | 0.0  |    37.7 |
+|         700  | 0.43   |    28  |
+|         1000  |  8.1 | 32.4
+
+**The throughput/second and error rate for UI for 5 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.0 | 3355.7 |
+|         7000   | 0.0 | 1497.6 |
+|         10000  | 0.0 | 1779.4
+
+**The throughput/second and error rate for Search microservice for 5 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.0  | 1112.6 |
+|         7000   | 0.0  | 706.7  |
+|         10000  | 0.0 | 971.5
+
+**The throughput/second and error rate for Explore microservice for 5 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|       5000    | 0.0  |    1198.5 |
+|       7000    | 0.0  |    3800.2 |
+|      10000    | 4.63 | 1470.4
+
+**The throughput/second and error rate for Upload microservice for 5 replicas**
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|      500      | 0.0   | 36.5 |
+|      700      | 0.29  | 25.8 |
+|     1000      | 15.7  | 32.3
 
 ## Jenkins
 ### Jobs and pipelines
