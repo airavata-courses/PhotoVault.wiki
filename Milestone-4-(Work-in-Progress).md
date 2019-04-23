@@ -37,6 +37,7 @@ TACC: http://129.114.104.27
 
 ### docker-ks8
 **Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s**
+
 **Description:** This branch contains all the YAML files that were used to create the services and deployments of our microservices. This branch also contains the configuration map and deployment files for Kube Monkey.
 
 ### website_blue and website_green: 
@@ -45,6 +46,7 @@ TACC: http://129.114.104.27
 https://github.com/airavata-courses/PhotoVault/tree/website_green
 
 **Jenkins pipeline:** (Vrishali)
+
 **Description:** This branch contains the code for the front end of the application
 
 ### loginSearch_blue and loginSearch_green:
