@@ -22,8 +22,7 @@ We also have different branches and docker files for each microservice (blue and
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 (Vrishali)
-### Additional Improvements
-(Vrishali)
+
 
 ## Steps to run the Project
 * UI can be accessed on
