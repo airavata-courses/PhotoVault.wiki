@@ -1,10 +1,10 @@
 ## Tasks Accomplished
 * OpenID Connect for Authentication
-* Deployed all services across IU and TACC datacenters
+* Deployed all services across IU and TACC data centers
 * Used HAProxy on IU and TACC
 * Used Nginx Reverse Proxy for intra-network cluster communication
 * Setup Blue-Green deployment on Kubernetes
-* Setup CI/CD to build and deploy Blue, Green Branches for each microservice
+* Setup CI/CD to build and deploy Blue-Green Branches for each microservice
 * Made new improvements to the web app
 ---- Add improvements here ---------
 ## Detailed Information
@@ -19,7 +19,7 @@ We used Nginx to internally map all our microservices, eliminate the need to har
 ### Setup Blue-Green deployment on Kubernetes
 
 Each microservice has its own Blue deployment and Green deployment file. Our Kubernetes cluster consist of 6 pods for each microservice i.e. 3 green pods and 3 blue pods.
-We also have different branches and docker files for each microservice (blue and green). The entire idea is that incase of a bug or error on a blue pod the traffic can quickly be swithced on to the green pod.
+We also have different branches and docker files for each microservice (blue and green). The entire idea is that incase of a bug or error on a blue pod the traffic can quickly be swithced on to the green pod and vice-versa.
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 (Vrishali)
@@ -27,7 +27,9 @@ We also have different branches and docker files for each microservice (blue and
 (Vrishali)
 
 ## Steps to run the Project
-* UI can be accessed on http://http://149.165.171.163
+* UI can be accessed on
+IU: http://149.165.171.163
+TACC: http://129.114.104.27
 * Jenkins Server: (Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
 * Kubernetes Dashboard: (Uteerna) 
