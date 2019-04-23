@@ -18,8 +18,8 @@ We used Nginx to internally map all our microservices, eliminate the need to har
 
 ### Setup Blue-Green deployment on Kubernetes
 
-Each microservice has its own Blue deployment and Green deployment file. Our Kubernetes cluster consist of 6 pods for each microservice i.e. 3 green pods and 3 blue pods.
-We also have different branches and docker files for each microservice (blue and green). The entire idea is that incase of a bug or error on a blue pod the traffic can quickly be swithced on to the green pod and vice-versa.
+Each microservice has its own Blue deployment and Green deployment file. Our Kubernetes cluster consist of 6 pods for each microservice i.e. 5 green pods and 5 blue pods.
+We also have different branches and docker files for each microservice (blue and green). The entire idea is that incase of a bug or error on a blue pod the traffic can quickly be switched on to the green pod and vice-versa.
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 (Vrishali)
@@ -75,4 +75,7 @@ https://github.com/airavata-courses/PhotoVault/tree/upload_green
 **Description:** This branch contains code for uploading the image microservice.
 
 ## Challenges faced
-**Blue-Green Deployment:** 
+* **Blue-Green Deployment:** After doing initial research, we figured out multiple ways to implement Blue-Green deployment. Figuring out the best way for our architecture and application was a challenge.
+* **OpenID Connect:** (Vrishali)
+* Figuring out a way to not hard-code IP addresses and port numbers on IU and TACC - We used Nginx to solve the problem.
+
