@@ -5,8 +5,7 @@
 * Used Nginx Reverse Proxy for intra-network cluster communication
 * Setup Blue-Green deployment on Kubernetes
 * Setup CI/CD to build and deploy Blue-Green Branches for each microservice
-* Made new improvements to the web app
----- Add improvements here ---------
+
 ## Detailed Information
 ### OpenID Connect
 (Vrishali)
