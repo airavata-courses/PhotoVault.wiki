@@ -17,7 +17,7 @@ We used Nginx to internally map all our microservices, eliminate the need to har
 
 ### Setup Blue-Green deployment on Kubernetes
 
-Each microservice has its own Blue deployment and Green deployment file. Our Kubernetes cluster consist of 6 pods for each microservice i.e. 5 green pods and 5 blue pods.
+Each microservice has its own Blue deployment and Green deployment file. Our Kubernetes cluster consist of 10 pods for each microservice i.e. 5 green pods and 5 blue pods.
 We also have different branches and docker files for each microservice (blue and green). The entire idea is that incase of a bug or error on a blue pod the traffic can quickly be switched on to the green pod and vice-versa.
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
