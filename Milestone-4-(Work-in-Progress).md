@@ -28,9 +28,10 @@ We also have different branches and docker files for each microservice (blue and
 
 ## Steps to run the Project
 * UI can be accessed on
-IU: http://149.165.171.163
+IU: http://149.165.171.163 <br/>
 TACC: http://129.114.104.27
-* Jenkins Server: (Vrishali)
+* Jenkins Server: <br/>
+(Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
 * Kubernetes Dashboard: (Uteerna) 
 
