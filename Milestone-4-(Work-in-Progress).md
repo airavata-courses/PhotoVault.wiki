@@ -31,7 +31,7 @@ TACC: http://129.114.104.27
 * Jenkins Server: <br/>
 (Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
-* Kubernetes Dashboard: (Uteerna) 
+* Kubernetes Dashboard: (Uteerna)
 
 ## Development branches are as follows
 
