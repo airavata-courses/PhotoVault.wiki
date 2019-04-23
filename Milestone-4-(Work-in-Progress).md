@@ -11,12 +11,17 @@
 ### OpenID Connect
 (Vrishali)
 ### Setup HAProxy on IU and TACC
-(Uteerna and Murtaza)
+We are using a new instance on each of our data centers for HAProxy. Each HAProxy is connected to both IU and TACC networks thereby ensuring that when any one of our data centers goes down, it redirects the traffic to the other network.
 ### Setup Nginx Reverse Proxy for intra-network cluster communication
-(Uteerna and Murtaza)
+
+We used Nginx to internally map all our microservices, eliminate the need to hard-code IP addresses and port numbers, and make our code uniform across IU and TACC networks.
+
 ### Setup Blue-Green deployment on Kubernetes
-(Uteerna and Murtaza)
-### Setup CI/CD to build and deploy Blue, Green Brnaches for each microservice
+
+Each microservice has its own Blue deployment and Green deployment file. Our Kubernetes cluster consist of 6 pods for each microservice i.e. 3 green pods and 3 blue pods.
+We also have different branches and docker files for each microservice (blue and green). The entire idea is that incase of a bug or error on a blue pod the traffic can quickly be swithced on to the green pod.
+
+### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 (Vrishali)
 ### Additional Improvements
 (Vrishali)
@@ -49,3 +54,22 @@ https://github.com/airavata-courses/PhotoVault/tree/loginSearch_green
 **Jenkins pipeline**: (Vrishali)
 
 **Description:** This branch contains the backend code for login tot he website and code for the search microservice. 
+
+### explore_blue and explore_green:
+**Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/explore_blue
+
+https://github.com/airavata-courses/PhotoVault/tree/explore_green
+
+**Description:** This branch contains the code for explore microservice
+
+### upload_blue and upload_green:
+**Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/upload_blue
+
+https://github.com/airavata-courses/PhotoVault/tree/upload_green
+
+**Jenkins pipeline:** (Vrishali)
+
+**Description:** This branch contains code for uploading the image microservice.
+
+## Challenges faced
+**Blue-Green Deployment:** 
