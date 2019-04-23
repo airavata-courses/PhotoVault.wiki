@@ -8,17 +8,17 @@
 * Made new improvements to the web app
 ---- Add improvements here ---------
 ## Detailed Information
-# OpenID Connect
+### OpenID Connect
 (Vrishali)
-# Setup HAProxy on IU and TACC
+### Setup HAProxy on IU and TACC
 (Uteerna and Murtaza)
-# Setup Nginx Reverse Proxy for intra-network cluster communication
+### Setup Nginx Reverse Proxy for intra-network cluster communication
 (Uteerna and Murtaza)
-# Setup Blue-Green deployment on Kubernetes
+### Setup Blue-Green deployment on Kubernetes
 (Uteerna and Murtaza)
-# Setup CI/CD to build and deploy Blue, Green Brnaches for each microservice
+### Setup CI/CD to build and deploy Blue, Green Brnaches for each microservice
 (Vrishali)
-# Additional Improvements
+### Additional Improvements
 (Vrishali)
 
 ## Steps to run the Project
