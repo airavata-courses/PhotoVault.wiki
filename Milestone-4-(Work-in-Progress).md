@@ -23,13 +23,15 @@ Each microservice has its own Blue deployment and Green deployment yaml file. Ou
 We also have different docker files for each microservice (blue and green). 
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
-(Vrishali)
+We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices. The Jenkins pipeline will build and deploy whenever a new commit is pushed to any of the branches. Whenever a commit is made Jenkins will apply the latest deployment on the kubernetes master.
 
 
 ## Steps to run the Project
-* UI can be accessed on
-IU: http://149.165.171.163 <br/>
-TACC: http://129.114.104.27
+* UI can be accessed on:
+
+**IU:** http://149.165.171.163
+
+**TACC:** http://129.114.104.27
 * Jenkins Server: <br/>
 (Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
