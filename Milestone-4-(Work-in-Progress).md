@@ -34,10 +34,13 @@ TACC: http://129.114.104.27
 (Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
 * Kubernetes Dashboard: 
-Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
-IU: https://149.165.157.198:31567/#!/overview?namespace=default <br>
+Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:
+
+IU: https://149.165.157.198:31567/#!/overview?namespace=default 
+
 TACC: https://129.114.104.199:31567/#!/overview?namespace=default
 
+(The token will be mailed to the peer reviewers and AI's)
 ## Development branches are as follows
 ### docker-ks8
 **Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s**
