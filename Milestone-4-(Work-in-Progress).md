@@ -27,10 +27,8 @@ We have set up Jenkins pipeline for each variant i.e. blue and green of the micr
 
 
 ## Steps to run the Project
-* UI can be accessed on:
-
-  **IU:** http://149.165.171.163
-
+* UI can be accessed on: <br>
+  **IU:** http://149.165.171.163 <br>
   **TACC:** http://129.114.104.27
 * Jenkins Server: <br/>
 (Vrishali)
