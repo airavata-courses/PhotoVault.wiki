@@ -27,7 +27,6 @@ We have set up Jenkins pipeline for each variant i.e. blue and green of the micr
 
 ### Jenkins Pipelines
 #### Website
-The Jenkins pipeline name and URL's for different microservices are as follows:
 **Blue IU:** <br>
 Pipeline name: website_instance_1_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_blue/
