@@ -35,42 +35,71 @@ TACC: https://129.114.104.199:31567/#!/overview?namespace=default
 ## Development branches are as follows
 ### docker-ks8
 **Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s**
+
 **Description:** This branch contains all the YAML files that were used to create the services and deployments of our microservices. This branch also contains the configuration map and deployment files for Kube Monkey.
 
+***
 ### website_blue and website_green: 
 **Blue Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/website_blue
-** Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/website_green
+
+**Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/website_green
+
 **Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_blue/
+
 **Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_green/
+
 **Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_blue/
+
 **Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_green/
+
 **Description:** This branch contains the code for the front end of the application
 
+***
 ### loginSearch_blue and loginSearch_green:
 **Blue Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/loginSearch_blue
-** Green Branch URL:**https://github.com/airavata-courses/PhotoVault/tree/loginSearch_green
+
+**Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/loginSearch_green
+
 **Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_blue/
-**Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
-**Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
-**Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
+
+**Green IU Jenkins pipeline: ** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
+
+**Blue TACC Jenkins pipeline: ** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
+
+**Green TACC Jenkins pipeline: ** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
+
 **Description:** This branch contains the backend code for login tot he website and code for the search microservice. 
 
+***
 ### explore_blue and explore_green:
 **Blue Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/explore_blue
+
 **Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/explore_green
+
 **Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_blue/
+
 **Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_green/
+
 **Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_blue/
+
 **Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_green/
+
 **Description:** This branch contains the code for explore microservice
 
+***
 ### upload_blue and upload_green:
 **Blue Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/upload_blue
+
 **Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/upload_green
+
 **Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_blue/
+
 **Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_green/
+
 **Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_blue/
+
 **Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_green/
+
 **Description:** This branch contains code for uploading the image microservice.
 
 ## Challenges faced
