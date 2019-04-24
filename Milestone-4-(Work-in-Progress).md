@@ -29,19 +29,16 @@ We have set up Jenkins pipeline for each variant i.e. blue and green of the micr
 ## Steps to run the Project
 * UI can be accessed on:
 
-**IU:** http://149.165.171.163
+  **IU:** http://149.165.171.163
 
-**TACC:** http://129.114.104.27
+  **TACC:** http://129.114.104.27
 * Jenkins Server: <br/>
 (Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
 * Kubernetes Dashboard: 
-Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:
-
-IU: https://149.165.157.198:31567/#!/overview?namespace=default 
-
-TACC: https://129.114.104.199:31567/#!/overview?namespace=default
-
+Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
+IU: https://149.165.157.198:31567/#!/overview?namespace=default <br>
+TACC: https://129.114.104.199:31567/#!/overview?namespace=default <br>
 (The token will be mailed to the peer reviewers and AI's)
 ## Development branches are as follows
 ### docker-ks8
