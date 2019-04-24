@@ -11,14 +11,16 @@
 
 ### Setup HAProxy and Nginx reverse proxy on IU and TACC
 For each data center, we had a new instance for High Availability Proxy. Each HAProxy is connected to both IU and TACC networks thereby ensuring that when any one of our data centers goes down, it redirects the traffic to the other data center. We can check the statistics of HAProxy on either HAProxy instances using the following URL:
-**IU:** http://149.165.171.163/haproxy?stats
+
+**IU:** http://149.165.171.163/haproxy?stats 
+
 **TACC:** http://129.114.104.27/haproxy?stats
 
 We used Nginx to internally map all our microservices, eliminate the need to hard-code IP addresses and port numbers and make our code uniform across IU and TACC networks.
 
 ### Setup Blue-Green deployment on Kubernetes for IU and TACC
-Each microservice has its own Blue deployment and Green deployment yaml file. Our Kubernetes cluster consists of 10 pods for each microservice i.e. 5 green pods and 5 blue pods.
-We also have different branches and docker files for each microservice (blue and green). The entire idea is that in case of a bug or error on a blue pod the traffic can quickly be switched on to the green pod and vice-versa.
+Each microservice has its own Blue deployment and Green deployment yaml file. Our Kubernetes cluster consists of 10 pods for each microservice i.e. 5 green pods and 5 blue pods. We have a different blue and green branch for each microservice so that one branch is always 1 commit ahead of the other. This would ensure that if the new commit has an issue or runs into an error then we can quickly switch the traffic to the other deployment.
+We also have different docker files for each microservice (blue and green). 
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 (Vrishali)
