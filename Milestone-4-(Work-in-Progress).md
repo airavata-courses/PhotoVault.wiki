@@ -31,7 +31,7 @@ We have set up Jenkins pipeline for each variant i.e. blue and green of the micr
 **IU:** http://149.165.171.163 <br>
 **TACC:** http://129.114.104.27
 * Jenkins Server: <br/>
-Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ 
+Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (The id and password will be e-mailed)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
 * Kubernetes Dashboard: 
 Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
