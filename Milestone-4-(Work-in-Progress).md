@@ -10,7 +10,11 @@
 (Vrishali)
 
 ### Setup HAProxy and Nginx reverse proxy on IU and TACC
-For each data center, we had a new instance for HAProxy. Each HAProxy is connected to both IU and TACC networks thereby ensuring that when any one of our data centers goes down, it redirects the traffic to the other data center. We used Nginx to internally map all our microservices, eliminate the need to hard-code IP addresses and port numbers and make our code uniform across IU and TACC networks.
+For each data center, we had a new instance for High Availability Proxy. Each HAProxy is connected to both IU and TACC networks thereby ensuring that when any one of our data centers goes down, it redirects the traffic to the other data center. We can check the statistics of HAProxy on either HAProxy instances using the following URL:
+**IU:** http://149.165.171.163/haproxy?stats
+**TACC:** http://129.114.104.27/haproxy?stats
+
+We used Nginx to internally map all our microservices, eliminate the need to hard-code IP addresses and port numbers and make our code uniform across IU and TACC networks.
 
 ### Setup Blue-Green deployment on Kubernetes for IU and TACC
 Each microservice has its own Blue deployment and Green deployment yaml file. Our Kubernetes cluster consists of 10 pods for each microservice i.e. 5 green pods and 5 blue pods.
@@ -27,7 +31,7 @@ TACC: http://129.114.104.27
 * Jenkins Server: <br/>
 (Vrishali)
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
-* Kubernetes Dashboard: (Uteerna)
+* Kubernetes Dashboard: 
 Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
 IU: https://149.165.157.198:31567/#!/overview?namespace=default <br>
 TACC: https://129.114.104.199:31567/#!/overview?namespace=default
@@ -62,11 +66,11 @@ TACC: https://129.114.104.199:31567/#!/overview?namespace=default
 
 **Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_blue/
 
-**Green IU Jenkins pipeline: ** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
+**Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
 
-**Blue TACC Jenkins pipeline: ** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
+**Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
 
-**Green TACC Jenkins pipeline: ** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
+**Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
 
 **Description:** This branch contains the backend code for login tot he website and code for the search microservice. 
 
