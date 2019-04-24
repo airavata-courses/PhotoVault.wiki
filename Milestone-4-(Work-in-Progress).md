@@ -24,6 +24,7 @@ We also have different docker files for each microservice (blue and green).
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices. The Jenkins pipeline will build and deploy whenever a new commit is pushed to any of the branches. Whenever a commit is made Jenkins will apply the latest deployment on the kubernetes master.
+
 **Website**
 **Blue IU Jenkins pipeline:** 
 
