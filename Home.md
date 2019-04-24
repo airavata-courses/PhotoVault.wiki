@@ -18,7 +18,7 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
 ![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Napkin_Diagram.jpg)
 
 ## Architecture Diagram:
-![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Architecture_Diagram.jpg)
+![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Kubernetes%20architecture_v2.jpg)
 
 ## User Stories:
 * Users have to first create an account to log in to the website.
@@ -26,4 +26,3 @@ PhotoVault is a website for photo storage. PhotoVault allows you to store your p
 * Users can view the images they uploaded to the website using "My Gallery".
 * Users can explore publically available photos.
 * Users can also search for photos using the captions that was provided while uploading the photo.
-
