@@ -99,8 +99,8 @@ Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_gre
 
 ## Steps to run the Project:
 * UI can be accessed on: <br>
-**IU:** http://149.165.171.163 <br>
-**TACC:** http://129.114.104.27
+**IU:** http://149.165.171.163 (HAProxy) <br>
+**TACC:** http://129.114.104.27 (HAProxy)
 * Jenkins Server: <br>
 Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (The id and password will be e-mailed)
 * KubeMonkey: <br>
