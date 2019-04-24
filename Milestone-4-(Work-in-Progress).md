@@ -25,104 +25,78 @@ We also have different docker files for each microservice (blue and green).
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices. The Jenkins pipeline will build and deploy whenever a new commit is pushed to any of the branches. Whenever a commit is made Jenkins will apply the latest deployment on the kubernetes master.
 
-**Website**
-**Blue IU Jenkins pipeline:** 
-
-Pipeline name: website_instance_1_blue
-
+#### Website
+**Blue IU Jenkins pipeline:** <br>
+Pipeline name: website_instance_1_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_blue/
 
-**Green IU Jenkins pipeline:** 
-
-Pipeline name: website_instance_1_green
-
+**Green IU Jenkins pipeline:** <br>
+Pipeline name: website_instance_1_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_green/
 
-**Blue TACC Jenkins pipeline:** 
-
-Pipeline name: website_instance_2_blue
-
+**Blue TACC Jenkins pipeline:** <br>
+Pipeline name: website_instance_2_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_blue/
 
-**Green TACC Jenkins pipeline:** 
-
-Pipeline name: website_instance_2_green
-
+**Green TACC Jenkins pipeline:** <br>
+Pipeline name: website_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_green/
 
-**LoginSearch**
-**Blue IU Jenkins pipeline:** 
+***
 
-Pipeline name: node_instance_1_blue
-
+#### LoginSearch
+**Blue IU Jenkins pipeline:** <br>
+Pipeline name: node_instance_1_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_blue/
 
-**Green IU Jenkins pipeline:** 
-
-Pipeline name: node_instance_1_green
-
+**Green IU Jenkins pipeline:** <br>
+Pipeline name: node_instance_1_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
 
-**Blue TACC Jenkins pipeline:** 
-
-Pipeline name: node_instance_2_blue
-
+**Blue TACC Jenkins pipeline:** <br>
+Pipeline name: node_instance_2_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
 
-**Green TACC Jenkins pipeline:** 
-
-Pipeline name: node_instance_2_green
-
+**Green TACC Jenkins pipeline:** <br>
+Pipeline name: node_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
 
-**Upload**
-**Blue IU Jenkins pipeline:** 
+***
 
-Pipeline name: python_instance_1_blue
-
+#### Upload
+**Blue IU Jenkins pipeline:** <br>
+Pipeline name: python_instance_1_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_blue/
 
-**Green IU Jenkins pipeline:** 
-
-Pipeline name: python_instance_1_green
-
+**Green IU Jenkins pipeline:** <br>
+Pipeline name: python_instance_1_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_green/
 
-**Blue TACC Jenkins pipeline:** 
-
-Pipeline name: python_instance_2_blue
-
+**Blue TACC Jenkins pipeline:** <br>
+Pipeline name: python_instance_2_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_blue/
 
-**Green TACC Jenkins pipeline:** 
-
-Pipeline name: python_instance_2_green
-
+**Green TACC Jenkins pipeline:** <br>
+Pipeline name: python_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_green/
 
-**Explore**
-**Blue IU Jenkins pipeline:** 
+***
 
-Pipeline name: java_instance_1_blue
-
+#### Explore
+**Blue IU Jenkins pipeline:**  <br>
+Pipeline name: java_instance_1_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_blue/
 
-**Green IU Jenkins pipeline:** 
-
-Pipeline name: java_instance_1_green
-
+**Green IU Jenkins pipeline:** <br>
+Pipeline name: java_instance_1_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_green/
 
-**Blue TACC Jenkins pipeline:** 
-
-Pipeline name: java_instance_2_blue
-
+**Blue TACC Jenkins pipeline:** <br>
+Pipeline name: java_instance_2_blue <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_blue/
 
-**Green TACC Jenkins pipeline:** 
-
-Pipeline name: java_instance_2_green
-
+**Green TACC Jenkins pipeline:** <br>
+Pipeline name: java_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_green/
 
 ## Steps to run the Project:
