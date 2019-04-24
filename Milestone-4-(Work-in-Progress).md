@@ -152,3 +152,5 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 * **Blue-Green Deployment:** After doing initial research, we figured out multiple ways to implement Blue-Green deployment. Figuring out the best way for our architecture and application was a challenge.
 * **OpenID Connect:** (Vrishali)
 * Figuring out a way to not hard-code IP addresses and port numbers on IU and TACC - We used Nginx to solve the problem.
+
+## Evolution over milestones
