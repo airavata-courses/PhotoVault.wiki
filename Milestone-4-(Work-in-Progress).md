@@ -24,17 +24,113 @@ We also have different docker files for each microservice (blue and green).
 
 ### Setup CI/CD to build and deploy Blue, Green branches for each microservice
 We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices. The Jenkins pipeline will build and deploy whenever a new commit is pushed to any of the branches. Whenever a commit is made Jenkins will apply the latest deployment on the kubernetes master.
+**Website**
+**Blue IU Jenkins pipeline:** 
 
+Pipeline name: website_instance_1_blue
 
-## Steps to run the Project
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_blue/
+
+**Green IU Jenkins pipeline:** 
+
+Pipeline name: website_instance_1_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_green/
+
+**Blue TACC Jenkins pipeline:** 
+
+Pipeline name: website_instance_2_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_blue/
+
+**Green TACC Jenkins pipeline:** 
+
+Pipeline name: website_instance_2_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_green/
+
+**LoginSearch**
+**Blue IU Jenkins pipeline:** 
+
+Pipeline name: node_instance_1_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_blue/
+
+**Green IU Jenkins pipeline:** 
+
+Pipeline name: node_instance_1_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
+
+**Blue TACC Jenkins pipeline:** 
+
+Pipeline name: node_instance_2_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
+
+**Green TACC Jenkins pipeline:** 
+
+Pipeline name: node_instance_2_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
+
+**Upload**
+**Blue IU Jenkins pipeline:** 
+
+Pipeline name: python_instance_1_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_blue/
+
+**Green IU Jenkins pipeline:** 
+
+Pipeline name: python_instance_1_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_green/
+
+**Blue TACC Jenkins pipeline:** 
+
+Pipeline name: python_instance_2_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_blue/
+
+**Green TACC Jenkins pipeline:** 
+
+Pipeline name: python_instance_2_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_green/
+
+**Explore**
+**Blue IU Jenkins pipeline:** 
+
+Pipeline name: java_instance_1_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_blue/
+
+**Green IU Jenkins pipeline:** 
+
+Pipeline name: java_instance_1_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_green/
+
+**Blue TACC Jenkins pipeline:** 
+
+Pipeline name: java_instance_2_blue
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_blue/
+
+**Green TACC Jenkins pipeline:** 
+
+Pipeline name: java_instance_2_green
+
+Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_green/
+
+## Steps to run the Project:
 * UI can be accessed on: <br>
 **IU:** http://149.165.171.163 <br>
 **TACC:** http://129.114.104.27
-* Jenkins Server: <br/>
-Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (The id and password will be e-mailed)
-* Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how pods were killed and new pods were spawned immediately (Zero downtime)
-* Kubernetes Dashboard: 
-Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
+* Jenkins Server: Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (The id and password will be e-mailed)
+* KubeMonkey: KubeMonkey logs can be used to see the different pods of the microservices being terminated randomly. The deployment logs can be checked to see which pods were terminated and which pods are scheduled to terminate. From the log, we can also check how new pods were spawned immediately with no downtime.
+* Kubernetes Dashboard: Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
 **IU:** https://149.165.157.198:31567/#!/overview?namespace=default <br>
 **TACC:** https://129.114.104.199:31567/#!/overview?namespace=default <br>
 (The token will be mailed to the peer reviewers and AI's)
@@ -50,14 +146,6 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 
 **Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/website_green
 
-**Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_blue/
-
-**Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_1_green/
-
-**Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_blue/
-
-**Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_green/
-
 **Description:** This branch contains the code for the front end of the application
 
 ***
@@ -66,29 +154,13 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 
 **Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/loginSearch_green
 
-**Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_blue/
-
-**Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_1_green/
-
-**Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_blue/
-
-**Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
-
-**Description:** This branch contains the backend code for login tot he website and code for the search microservice. 
+**Description:** This branch contains the backend code for login to the website and code for the search microservice. 
 
 ***
 ### explore_blue and explore_green:
 **Blue Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/explore_blue
 
 **Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/explore_green
-
-**Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_blue/
-
-**Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_1_green/
-
-**Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_blue/
-
-**Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_green/
 
 **Description:** This branch contains the code for explore microservice
 
@@ -97,14 +169,6 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 **Blue Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/upload_blue
 
 **Green Branch URL:** https://github.com/airavata-courses/PhotoVault/tree/upload_green
-
-**Blue IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_blue/
-
-**Green IU Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_1_green/
-
-**Blue TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_blue/
-
-**Green TACC Jenkins pipeline:** http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_green/
 
 **Description:** This branch contains code for uploading the image microservice.
 
