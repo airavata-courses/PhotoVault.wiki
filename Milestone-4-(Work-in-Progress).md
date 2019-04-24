@@ -154,4 +154,8 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 * **OpenID Connect:** (Vrishali)
 * Figuring out a way to not hard-code IP addresses and port numbers on IU and TACC - We used Nginx to solve the problem.
 
+## Improvements from Milestone3
+* Adding OAuth which provided another easier way for the users to log in to the website using their Gmail id.
+* The distributed systems architecture has increased the scalability of the project.  
+
 ## Evolution over milestones
