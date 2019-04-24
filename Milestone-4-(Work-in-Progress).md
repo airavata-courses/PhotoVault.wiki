@@ -43,7 +43,6 @@ Pipeline name: website_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/website_instance_2_green/
 
 ***
-
 #### LoginSearch
 **Blue IU Jenkins pipeline:** <br>
 Pipeline name: node_instance_1_blue <br>
@@ -62,7 +61,6 @@ Pipeline name: node_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/node_instance_2_green/
 
 ***
-
 #### Upload
 **Blue IU Jenkins pipeline:** <br>
 Pipeline name: python_instance_1_blue <br>
@@ -81,7 +79,6 @@ Pipeline name: python_instance_2_green <br>
 Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/python_instance_2_green/
 
 ***
-
 #### Explore
 **Blue IU Jenkins pipeline:**  <br>
 Pipeline name: java_instance_1_blue <br>
@@ -103,12 +100,16 @@ Pipeline URL: http://149.165.156.42:8080/view/Blue_Green/job/java_instance_2_gre
 * UI can be accessed on: <br>
 **IU:** http://149.165.171.163 <br>
 **TACC:** http://129.114.104.27
-* Jenkins Server: Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (The id and password will be e-mailed)
-* KubeMonkey: KubeMonkey logs can be used to see the different pods of the microservices being terminated randomly. The deployment logs can be checked to see which pods were terminated and which pods are scheduled to terminate. From the log, we can also check how new pods were spawned immediately with no downtime.
-* Kubernetes Dashboard: Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
+* Jenkins Server: <br>
+Jenkins Server is running at URL: http://149.165.156.42:8080/view/PhotoVault/ (The id and password will be e-mailed)
+* KubeMonkey: <br>
+KubeMonkey logs can be used to see the different pods of the microservices being terminated randomly. The deployment logs can be checked to see which pods were terminated and which pods are scheduled to terminate. From the log, we can also check how new pods were spawned immediately with no downtime.
+* Kubernetes Dashboard: <br>
+Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the applications running in the cluster and troubleshoot them using the dashboard. We have setup Kubernetes dashboard for both our Kubernetes masters. The dashboards can be accessed at:<br>
 **IU:** https://149.165.157.198:31567/#!/overview?namespace=default <br>
 **TACC:** https://129.114.104.199:31567/#!/overview?namespace=default <br>
 (The token will be mailed to the peer reviewers and AI's)
+
 ## Development branches are as follows
 ### docker-ks8
 **Branch URL: https://github.com/airavata-courses/PhotoVault/tree/docker_k8s**
