@@ -159,3 +159,8 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 * The distributed systems architecture has increased the scalability of the project.  
 
 ## Evolution over milestones
+Over the course of four milestones, our architecture evolved tremendously.
+* Initially during milestone 1, all our services were hosted on our local machine, replicating our application required others to manually install all dependencies. 
+* Milestone 2 saw our microservices hosted on IU data center instances. Also, we used Jenkins to automate our CI/CD processes which would automatically build and deploy our services on virtual machines.
+* Over Milestone 3, we dockerized all our services and used kubernetes to deploy them on multiple pods. Docker enabled us to make our services plug-and-play. Also, we used JMeter for capacity testing and Kube-Monkey for fault tolerance. 
+* Finally, during Milestone 4, we replicated all our services on multiple data centers, used HAProxy to make our application available even when one of the data centers goes down and implemented Blue-Green Deployment.
