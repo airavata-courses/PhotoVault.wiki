@@ -6,6 +6,10 @@
 * Setup CI/CD to build and deploy Blue-Green Branches for each microservice
 
 ## Detailed Information
+
+### Architecture Diagram:
+![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Kubernetes%20architecture_v2.jpg)
+
 ### OpenID Connect
 (Vrishali)
 
