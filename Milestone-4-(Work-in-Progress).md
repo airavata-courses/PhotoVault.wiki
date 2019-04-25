@@ -14,7 +14,7 @@ For each data center, we had a new instance for High Availability Proxy. Each HA
 
 **IU:** http://149.165.171.163/haproxy?stats 
 
-**TACC:** http://129.114.104.27/haproxy?stats
+**TACC:** http://129.114.104.64/haproxy?stats
 
 We used Nginx to internally map all our microservices, eliminate the need to hard-code IP addresses and port numbers and make our code uniform across IU and TACC networks.
 
