@@ -11,7 +11,7 @@
 ![](https://github.com/airavata-courses/PhotoVault/blob/Diagrams/Kubernetes%20architecture_v2.jpg)
 
 ### OpenID Connect
-We have integrated Auth0 that provides authentication and authorization as a service. Users are able to log in either with username/password or with their Google accounts. We retrieve the user's profile after the login and apply our authorization policies.
+We have integrated Auth0 with our application that provides authentication and authorization as a service. Users are able to log in either with username/password or with their Google accounts. We retrieve the user's profile after the login and apply our authorization policies.
 
 ### Setup HAProxy and Nginx reverse proxy on IU and TACC
 For each data center, we had a new instance for High Availability Proxy. Each HAProxy is connected to both IU and TACC networks thereby ensuring that when any one of our data centers goes down, it redirects the traffic to the other data center. We can check the statistics of HAProxy on either HAProxy instances using the following URL:
