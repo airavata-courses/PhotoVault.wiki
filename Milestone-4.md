@@ -4,6 +4,8 @@
 * Used HAProxy and Nginx reverse proxy on IU and TACC 
 * Setup Blue-Green deployment on Kubernetes for IU and TACC 
 * Setup CI/CD to build and deploy Blue-Green Branches for each microservice
+* Test cases for all microservices
+* UI improvement
 
 ## Detailed Information
 
@@ -161,6 +163,8 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 ## Improvements from Milestone3
 * Adding OAuth which provided another easier way for the users to log in to the website using their Gmail id.
 * The distributed systems architecture has increased the scalability of the project.  
+* Auto refresh after uploading the image added to the website.
+* Added image carousel.
 
 ## Evolution over milestones
 Over the course of four milestones, our architecture evolved tremendously.
