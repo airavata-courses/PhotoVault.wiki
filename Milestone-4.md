@@ -157,7 +157,7 @@ Kubernetes dashboard is a web-based UI for Kubernetes cluster. We can manage the
 
 ## Challenges faced
 * **Blue-Green Deployment:** After doing initial research, we figured out multiple ways to implement Blue-Green deployment. Figuring out the best way for our architecture and application was a challenge.
-* **OpenID Connect:** (Vrishali)
+* **OpenID Connect:** When implementing Oauth2, we were facing 'Invalid host header' issue while accessing the website using the domain name of the instance. Since we were unable to find a solution, we resorted to implementing Auth0 instead.
 * Figuring out a way to not hard-code IP addresses and port numbers on IU and TACC - We used Nginx to solve the problem.
 
 ## Improvements from Milestone3
